@@ -1,0 +1,3 @@
+doctoralDegreeFrom(ID73899,ID4526)@[26,40]
+advisor(ID73610,ID73899)@[2,32]
+advisor(ID73934,ID73899)@[0,12]

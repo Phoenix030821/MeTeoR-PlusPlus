@@ -1,0 +1,5 @@
+/build/
+/log/
+/data/weather/weather_dataset.txt
+__pycache__/
+.DS_Store

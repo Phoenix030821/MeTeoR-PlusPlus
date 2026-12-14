@@ -1,0 +1,4 @@
+publicationAuthor(ID56569,ID56302)@[17,19]
+GraduateStudent(ID56302)@[0,28]
+teachingAssistantOf(ID56302,ID56253)@[4,6]
+publicationAuthor(ID60090,ID59767)@[2,23]
